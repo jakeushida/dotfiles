@@ -9,6 +9,8 @@ brew "mas"
 brew "nano"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
 # runpodctl is a CLI tool to manage your GPU pods on RunPod.
