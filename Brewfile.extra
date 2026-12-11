@@ -8,6 +8,7 @@
 cask "onedrive"   # on this Mac OneDrive self-updates ahead of the cask, so brew bundle may warn; harmless
 
 # Not installed by Homebrew — set up by hand on a new Mac:
+#   Claude Duet       download the DMG from https://claude.com/product/claude-duet (no cask yet)
 #   GlobalProtect     uni VPN: follow the University of Melbourne's VPN instructions
 #   LockDown Browser  exam browser: download via the link on the exam's Canvas page
 #                     Needs Rosetta 2 first: softwareupdate --install-rosetta --agree-to-license
